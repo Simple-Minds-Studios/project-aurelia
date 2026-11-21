@@ -1,0 +1,20 @@
+{
+  "source_repository": "Bartron773/project-aurelia",
+  "source_default_sha": "f48874e2cb6199d4e32a6190082baf31d9a12674",
+  "organization_sha_before_audit": "5b2a293c555c7f318983f7bde85948497ab54425",
+  "common_ancestor": "f48874e2cb6199d4e32a6190082baf31d9a12674",
+  "source_description": null,
+  "source_homepage": null,
+  "preserved_branches": [],
+  "source_branch_map": [
+    {
+      "source_branch": "main",
+      "sha": "f48874e2cb6199d4e32a6190082baf31d9a12674",
+      "preserved_in": "organization main ancestry"
+    }
+  ],
+  "source_tags": [],
+  "issues_and_pull_requests": [],
+  "releases": [],
+  "note": "Git history and branch tips are preserved under archive/personal/*. GitHub issue/PR numbers, review threads, check runs, permissions and secrets are not Git objects. Source records remain at their original URLs. No credential values have been copied."
+}
